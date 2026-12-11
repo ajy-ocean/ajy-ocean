@@ -34,8 +34,6 @@ When the code stops, the frequency stays high. Tuned into:
 
 ### 🤝 Connect with me
 
-[![LinkedIn Badge](https://img.shields.io/badge/-Ajay%20Laxmi%20Rawat-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/rawatji-ajay/)
-[![X Badge](https://img.shields.io/badge/-@ajy_ocean-black?style=flat-square&logo=x&logoColor=white)](https://x.com/ajy_ocean)
 [![Gmail Badge](https://img.shields.io/badge/-rawat.ajyy@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:rawat.ajyy@gmail.com)
 
 ---
@@ -49,6 +47,6 @@ When the code stops, the frequency stays high. Tuned into:
 
 <p align="center">
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=ajy-ocean&theme=github-dark&hide_border=true)
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ajy-ocean&theme=github_dark)
 
 </p>
